@@ -14,6 +14,7 @@
   <link rel="icon" href="assets/app-icon.png" type="image/png">
   <link rel="preload" href="assets/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
@@ -80,23 +81,28 @@
       </div>
       <figure class="queue-preview">
         <img class="queue-backdrop" src="assets/moon-over-the-valley.webp" width="600" height="600" loading="lazy" alt="">
-        <div class="queue-panel" aria-hidden="true">
+        <div class="queue-panel">
           <div class="queue-heading"><strong>Up next</strong><span>On your TV</span></div>
-          <div class="queue-row">
+          <div class="queue-row" data-queue-row data-current>
             <img src="assets/moon-over-the-valley.webp" width="56" height="42" alt="">
             <div><strong>Moon Over the Valley</strong><span>Playing now</span></div>
-            <span class="queue-pulse"><i></i><i></i><i></i></span>
+            <span>4:06</span>
           </div>
-          <div class="queue-row">
-            <span class="queue-thumb dusk"></span>
+          <div class="queue-row" data-queue-row>
+            <span class="queue-thumb dusk" aria-hidden="true"></span>
             <div><strong>The Last Light</strong><span>Up next</span></div>
             <span>4:18</span>
           </div>
-          <div class="queue-row">
-            <span class="queue-thumb dawn"></span>
+          <div class="queue-row" data-queue-row>
+            <span class="queue-thumb dawn" aria-hidden="true"></span>
             <div><strong>After the Rain</strong><span>In queue</span></div>
             <span>3:52</span>
           </div>
+          <div class="queue-controls" hidden>
+            <button type="button" data-queue-step="-1" disabled>Previous</button>
+            <button type="button" data-queue-step="1">Next track</button>
+          </div>
+          <p class="visually-hidden" aria-live="polite" data-queue-status></p>
         </div>
         <figcaption>Queue preview with sample tracks</figcaption>
       </figure>
@@ -147,6 +153,7 @@
       <a class="brand" href="#top"><img src="assets/app-icon.png" width="38" height="38" alt="">Living Room Remote</a>
       <div class="footer-links">
         <a href="#setup">Installation</a>
+        <a href="https://blessed-shammah.github.io/nfc-card-site/">NFC Card</a>
         <a href="https://github.com/Blessed-Shammah/living-room-remote-site">Site on GitHub</a>
       </div>
     </div>
