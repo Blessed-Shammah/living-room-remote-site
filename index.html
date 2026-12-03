@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#171122">
+<meta name="description" content="Find a song, play it on your Samsung TV, and control the queue from your Android device.">
+<title>Living Room Remote</title>
+<style>
+:root{color-scheme:dark;--back:#171122;--panel:#241a32;--raise:#30233f;--line:#483757;--text:#fff7ff;--soft:#c9b9d7;--peach:#ffd0a8;--violet:#d8c1ff;--ink:#31192f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--back);color:var(--text);font:1rem/1.65 system-ui,sans-serif}a{color:inherit;text-underline-offset:.22em}a:focus-visible{outline:3px solid var(--violet);outline-offset:4px}h1,h2,h3,p,figure{margin:0}h1,h2{line-height:1.05;letter-spacing:-.046em}h1{font-size:clamp(3rem,6.9vw,6.2rem);font-weight:760;max-width:11ch}h2{font-size:clamp(2.2rem,4vw,3.3rem)}h3{font-size:1.22rem;letter-spacing:-.02em}.wrap{width:min(1120px,calc(100% - 3rem));margin-inline:auto}header{border-bottom:1px solid var(--line)}header .wrap,footer .wrap{display:flex;align-items:center;justify-content:space-between;min-height:74px;gap:1.1rem}.brand{font-weight:750;letter-spacing:-.025em;text-decoration:none;display:flex;gap:.65rem;align-items:center}.mark{width:1.8rem;height:1.8rem;display:inline-grid;place-items:center;background:var(--peach);color:var(--ink);border-radius:.42rem}.tv-shape{display:block;width:57%;height:44%;border:2px solid currentColor;border-radius:.14rem;position:relative}.tv-shape::after{content:"";position:absolute;inset:auto 20% -.35rem;border-bottom:2px solid currentColor}nav{display:flex;gap:clamp(.75rem,3vw,1.8rem)}nav a{color:var(--soft);font-weight:650;text-decoration:none}nav a:hover{text-decoration:underline}.hero{padding:clamp(3.2rem,9vw,8rem) 0;overflow:hidden}.hero .wrap{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(2rem,6vw,6rem);align-items:center}.hero p{font-size:clamp(1.08rem,2vw,1.24rem);max-width:39ch;margin:1.25rem 0 1.65rem;color:var(--soft)}.button{display:inline-flex;align-items:center;min-height:48px;padding:.65rem 1.15rem;background:var(--peach);color:var(--ink);border-radius:.64rem;font-weight:760;text-decoration:none}.button:hover{background:#ffe3cc}.preview{width:min(360px,100%);margin-inline:auto;background:var(--panel);padding:1rem;border:1px solid var(--line);border-radius:1.1rem}.preview-header,.chips,.preview-nav,.device-item,.preview-heading{display:flex;align-items:center;gap:.7rem}.preview-header{font-size:1.12rem;font-weight:760;margin-bottom:.9rem}.chips{flex-wrap:wrap;margin-bottom:1.1rem}.chip{color:var(--soft);border:1px solid var(--line);border-radius:.55rem;padding:.2rem .5rem;font-size:.78rem;font-weight:650}.preview-heading{justify-content:space-between}.preview-heading strong{font-size:1.5rem;letter-spacing:-.04em}.preview-heading span{background:var(--raise);height:2.55rem;width:2.55rem;display:grid;place-items:center;color:var(--violet);border-radius:.6rem}.preview-panel{background:var(--raise);padding:.75rem;border-radius:.72rem;margin-top:.75rem}.device-item{margin-top:.45rem;border-top:1px solid var(--line);padding-top:.7rem;justify-content:space-between}.device-item small{display:block;color:var(--soft);font-size:.8rem}.preview-nav{border-top:1px solid var(--line);padding-top:.85rem;margin-top:1.15rem;color:var(--soft);justify-content:space-around;font-size:.85rem;font-weight:650}.preview figcaption{font-size:.78rem;color:var(--soft);text-align:center;margin-top:.7rem}.section{padding:clamp(3rem,7vw,5.5rem) 0}.features{border-top:1px solid var(--line)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.55rem;margin-top:1.9rem}.feature-grid article{border-top:2px solid var(--violet);padding-top:.9rem}.feature-grid p,.setup li,.setup p{color:var(--soft);margin-top:.45rem}.setup{background:var(--panel);border-top:1px solid var(--line)}.setup .wrap{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(1.5rem,7vw,6rem)}.setup ol{margin:0;padding-left:1.25rem}.setup li{padding-left:.3rem;margin:0 0 .75rem}.setup li::marker{color:var(--peach);font-weight:800}pre{padding:1rem;background:var(--back);border-radius:.65rem;white-space:pre-wrap;overflow-wrap:anywhere}footer .wrap{flex-wrap:wrap;padding:.6rem 0;color:var(--soft)}footer a{font-weight:700}.skip{position:absolute;top:.5rem;left:.5rem;background:var(--peach);color:var(--ink);padding:.6rem;transform:translateY(-180%)}.skip:focus{transform:none}
+@media(max-width:760px){.hero .wrap,.setup .wrap{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr;gap:1.15rem}.preview{margin-inline:0}}
+@media(max-width:380px){.wrap{width:calc(100% - 2rem)}nav{gap:.55rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a href="#main" class="brand"><span class="mark" aria-hidden="true"><span class="tv-shape"></span></span>Living Room Remote</a>
+  <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#setup">Setup</a></nav>
+</div></header>
+<main id="main">
+  <section class="hero" aria-labelledby="intro">
+    <div class="wrap">
+      <div>
+        <h1 id="intro">Play YouTube on your TV.</h1>
+        <p>Find a song, put it in the queue, and control your Samsung TV from an Android device on the same Wi-Fi.</p>
+        <a class="button" href="#setup">Set up your remote</a>
+      </div>
+      <figure class="preview">
+        <div aria-hidden="true">
+          <div class="preview-header"><span class="mark"><span class="tv-shape"></span></span>Living Room</div>
+          <div class="chips"><span class="chip">TV disconnected</span><span class="chip">YouTube unlinked</span></div>
+          <div class="preview-heading"><strong>Find your TV</strong><span><i class="tv-shape"></i></span></div>
+          <div class="preview-panel">
+            <strong>Nearby TVs</strong>
+            <div class="device-item"><div><strong>Living room TV</strong><small>Samsung Tizen · 192.168.1.42</small></div><span class="chip">Connect</span></div>
+          </div>
+        </div>
+        <figcaption>Discovery screen with a sample TV</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section features" id="features"><div class="wrap">
+    <h2>From one screen.</h2>
+    <div class="feature-grid">
+      <article><h3>Find and connect</h3><p>Scan your Wi-Fi for Samsung TVs or enter an IP address. The app remembers the TV you select.</p></article>
+      <article><h3>Play and queue</h3><p>Search YouTube, play a track right away, add it to the queue, or place it after the current track.</p></article>
+      <article><h3>Control the TV</h3><p>Use volume, mute, home, back, navigation keys, and power from the TV tab.</p></article>
+    </div>
+  </div></section>
+  <section class="section setup" id="setup"><div class="wrap">
+    <div><h2>Connect in a few taps.</h2><p>For Android 7 or later and Samsung Tizen TVs that expose the local remote-control API.</p></div>
+    <div>
+      <ol>
+        <li>Get the project from the <a href="https://github.com/Blessed-Shammah/living-room-remote">source repository</a> and build the APK using the instructions in its README.</li>
+        <li>Install the APK, join the TV’s Wi-Fi, and select your TV. Choose Allow if it prompts you.</li>
+        <li>In YouTube on the TV, open Settings and select Link with TV code. Enter the code in Living Room Remote.</li>
+      </ol>
+      <pre><code>npm ci
+npm run build</code></pre>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap"><strong>Living Room Remote</strong><a href="https://github.com/Blessed-Shammah/living-room-remote">Project source</a></div></footer>
+</body>
+</html>
