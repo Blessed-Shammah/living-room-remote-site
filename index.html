@@ -11,16 +11,18 @@
   <meta property="og:url" content="https://blessed-shammah.github.io/living-room-remote-site/">
   <meta property="og:image" content="https://blessed-shammah.github.io/living-room-remote-site/assets/listening-room.webp">
   <title>Living Room Remote — Samsung TV Remote for Android</title>
-  <link rel="icon" href="assets/app-icon.png" type="image/png">
+  <link rel="icon" href="assets/app-icon.png?v=2" type="image/png" sizes="256x256">
+  <link rel="apple-touch-icon" href="assets/app-icon.png?v=2">
   <link rel="preload" href="assets/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=scene-2">
   <script src="site.js" defer></script>
+  <script src="motion.js?v=scene-2" defer></script>
 </head>
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap header-row">
-      <a class="brand" href="#top"><img src="assets/app-icon.png" width="38" height="38" alt="">Living Room Remote</a>
+      <a class="brand" href="#top"><img src="assets/app-icon.png?v=2" width="38" height="38" alt="">Living Room Remote</a>
       <nav class="site-nav" aria-label="Main navigation">
         <a href="#features">Features</a>
         <a href="#setup">Setup</a>
@@ -34,15 +36,19 @@
       <img class="hero-photo" src="assets/listening-room.webp" width="1600" height="1066" fetchpriority="high" alt="">
       <div class="wrap hero-layout">
         <div class="hero-copy">
+          <div class="hero-brand"><img src="assets/app-icon.png?v=2" width="68" height="68" alt=""><strong>Living Room Remote</strong></div>
           <h1 id="hero-title">Your TV.<br> Your next track.</h1>
           <p>Play YouTube on your Samsung TV. Search for songs, line up what’s next, and handle the volume from your Android phone.</p>
           <a class="download-button" href="downloads/Living-Room-Remote-1.1.1.apk" download><span class="download-icon" aria-hidden="true"></span>Download APK</a>
-          <p class="download-meta">Android 7+ <span aria-hidden="true">·</span> v1.1.1 <span aria-hidden="true">·</span> 58 MB</p>
+          <div class="hero-meta">
+            <p class="download-meta">Android 7+ <span aria-hidden="true">·</span> v1.1.1 <span aria-hidden="true">·</span> 58 MB</p>
+            <button class="motion-toggle" type="button" data-motion-toggle aria-label="Page motion" aria-pressed="false" hidden>Motion <span data-motion-label>off</span></button>
+          </div>
         </div>
         <figure class="hero-preview">
           <div class="phone" aria-hidden="true">
             <div class="phone-screen">
-              <div class="phone-brand"><img src="assets/app-icon.png" width="28" height="28" alt="">Living Room</div>
+              <div class="phone-brand"><img src="assets/app-icon.png?v=2" width="28" height="28" alt="">Living Room</div>
               <div class="phone-status"><span></span> TV connected</div>
               <div class="phone-heading">Now playing</div>
               <div class="phone-player">
@@ -150,7 +156,7 @@
 
   <footer class="site-footer">
     <div class="wrap footer-row">
-      <a class="brand" href="#top"><img src="assets/app-icon.png" width="38" height="38" alt="">Living Room Remote</a>
+      <a class="brand" href="#top"><img src="assets/app-icon.png?v=2" width="38" height="38" alt="">Living Room Remote</a>
       <div class="footer-links">
         <a href="#setup">Installation</a>
         <a href="https://blessed-shammah.github.io/nfc-card-site/">NFC Card</a>
