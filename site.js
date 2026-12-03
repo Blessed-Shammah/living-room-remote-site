@@ -14,8 +14,15 @@ function showTrack(index) {
     else if (position === current + 1) status.textContent = 'Up next';
     else status.textContent = position < current ? 'Played' : 'In queue';
   });
-  previous.disabled = current === 0;
-  next.disabled = current === tracks.length - 1;
+  const atStart = current === 0;
+  const atEnd = current === tracks.length - 1;
+  if (atStart && document.activeElement === previous) {
+    next.focus({ preventScroll: true });
+  } else if (atEnd && document.activeElement === next) {
+    previous.focus({ preventScroll: true });
+  }
+  previous.disabled = atStart;
+  next.disabled = atEnd;
   announcement.textContent = `Preview playing ${tracks[current].querySelector('strong').textContent}`;
 }
 
